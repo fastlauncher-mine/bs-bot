@@ -2,7 +2,7 @@
 
 Research prototype for a Brawl Stars tactical AI. It currently has a synthetic Q-learning environment and a video-review pipeline for human-labeled match examples.
 
-## Learn from match videos
+## First milestone: 100 competitive series\n\nCheck the researched results catalog with `python scripts/validate_match_catalog.py`. The catalog includes public result metadata and some linked VODs; it is **not** 100 trained matches. See `data/README.md` for provenance and the video-review workflow.\n\n## Learn from match videos
 Use only videos you own, have permission to use, or are otherwise authorized to process. Respect platform terms and copyright; no automated scraping or DRM bypass is included.
 
 1. Install: `pip install -e ".[vision,dev]"`
@@ -22,8 +22,11 @@ Metrics from the synthetic simulator do not predict real Brawl Stars win rate.
 - `src/bsbot/`: Q-learning, observation, tactical policy and simulator.
 - `scripts/sample_video_frames.py`: sample frames from an authorized local video.
 - `scripts/train_from_annotations.py`: behavior-cloning trainer.
-- `scripts/audit_annotations.py`: dataset integrity, duplicate, action-balance and 3k/6k progress audit.
-- `data/DATASET_SCALE.md`: large-dataset collection rules and target.
+- `scripts/audit_annotations.py`: validates reviewed labels; first milestone is 100 labeled matches, later target 3k–6k.
+- `scripts/validate_match_catalog.py`: checks the 100-result catalog.
+- `data/match_catalog_100.json`: 100 competitive series results (metadata only).
+- `data/official_vods_2026.json`: 18 public broadcast references (not downloaded or processed).
+- `data/DATASET_SCALE.md`: collection targets and data-quality rules.
 - `data/README.md`: annotation schema and responsible dataset workflow.
 - `android/`: early Android starter; not a complete autonomous player.
 
