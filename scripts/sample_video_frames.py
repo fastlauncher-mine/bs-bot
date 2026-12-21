@@ -39,7 +39,7 @@ def main() -> None:
     fps = cap.get(cv2.CAP_PROP_FPS) or 30.0
     frame_count = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
     duration = frame_count / fps if frame_count else 0.0
-    if args.start_seconds >= duration and duration > 0:
+    if args.start_seconds >= duration > 0:
         raise SystemExit("Start time is beyond the video duration")
     cap.set(cv2.CAP_PROP_POS_MSEC, args.start_seconds * 1000)
     step = max(1, round(fps * args.every_seconds))
