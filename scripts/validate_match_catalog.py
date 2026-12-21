@@ -15,14 +15,21 @@ def validate(path: Path, expected: int = 100) -> dict:
     if not isinstance(matches, list):
         return {"valid": False, "errors": ["matches must be a list"], "count": 0}
     for index, item in enumerate(matches, 1):
-        for field in ("id", "date", "event", "team_a", "team_b", "score", "result_source"):
+        for field in (
+            "id", "match_id", "date", "event", "team_a", "team_b", "score", "result_source"
+        ):
             if not item.get(field):
                 errors.append(f"match {index}: missing {field}")
-        if item.get("id") in ids:
-            errors.append(f"match {index}: duplicate id {item.get('id')}")
-        ids.add(item.get("id"))
-        key = (item.get("date", ""), item.get("event", ""),
-               item.get("team_a", ""), item.get("team_b", ""))
+        match_id = item.get("match_id")
+        if match_id in ids:
+            errors.append(f"match {index}: duplicate match_id {match_id}")
+        ids.add(match_id)
+        key = (
+            item.get("date", ""),
+            item.get("event", ""),
+            item.get("team_a", ""),
+            item.get("team_b", ""),
+        )
         if key in keys:
             errors.append(f"match {index}: duplicate matchup {key}")
         keys.add(key)
