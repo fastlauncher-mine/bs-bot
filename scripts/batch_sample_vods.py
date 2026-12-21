@@ -74,7 +74,7 @@ def main() -> None:
                     "match_id": None,
                     "match_assignment_status": "needs_human_segment_review",
                 })
-                enriched_handle.write(json.dumps(frame, ensure_ascii=False) + "\\n")
+                enriched_handle.write(json.dumps(frame, ensure_ascii=False) + "\n")
         processed.append({
             "source_id": source_id,
             "video_file": video.name,
