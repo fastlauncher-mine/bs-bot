@@ -64,7 +64,7 @@ def main() -> None:
                 "source_video": args.video.name,
                 "timestamp_seconds": round(absolute_seconds, 3),
                 "label": None,
-            }, ensure_ascii=False) + "\\n")
+            }, ensure_ascii=False) + "\n")
             saved += 1
             frame_index += step
             cap.set(cv2.CAP_PROP_POS_FRAMES, frame_index)
