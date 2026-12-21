@@ -33,7 +33,7 @@ def audit(path: Path, target_min: int = 3000, target_max: int = 6000) -> dict:
             try:
                 item = json.loads(raw)
                 if not isinstance(item, dict):
-                    raise ValueError("row must be a JSON object")
+                    raise TypeError("row must be a JSON object")
                 missing = REQUIRED - item.keys()
                 if missing:
                     raise ValueError(f"missing fields: {', '.join(sorted(missing))}")
@@ -49,7 +49,7 @@ def audit(path: Path, target_min: int = 3000, target_max: int = 6000) -> dict:
                 if int(item["distance"]) < 0:
                     raise ValueError("distance must be >= 0")
                 if not isinstance(item["in_danger"], bool) or not isinstance(item["obstacle_near"], bool):
-                    raise ValueError("in_danger and obstacle_near must be booleans")
+                    raise TypeError("in_danger and obstacle_near must be booleans")
                 match_id = str(item.get("match_id", "")).strip()
                 stamp = str(item.get("timestamp_seconds", item.get("frame", ""))).strip()
                 if not match_id:
