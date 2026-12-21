@@ -5,8 +5,8 @@ Labels are human-reviewed action estimates, not ground-truth button telemetry.
 from __future__ import annotations
 
 import argparse
-import json
 from collections import defaultdict
+import json
 from pathlib import Path
 
 from bsbot.agent import QLearningAgent
