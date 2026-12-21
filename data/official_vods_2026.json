@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "count": 18,
-  "disclaimer": "Public video references only. No video has been downloaded, sampled or labeled by adding this catalog.",
+  "disclaimer": "Public tournament broadcast references only. No video has been downloaded, sampled or labeled by adding this catalog. A source may contain several separate match series.",
   "sources": [
     {
       "id": "wf26-d1",
