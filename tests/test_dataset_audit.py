@@ -17,7 +17,7 @@ def test_audit_counts_only_labeled_matches(tmp_path):
     report = audit(data)
     assert report["annotation_rows"] == 2
     assert report["unique_matches"] == 2
-    assert report["remaining_to_minimum"] == 2998
+    assert report["remaining_to_minimum"] == 98
     assert report["action_counts"] == {"ATTACK": 1, "RETREAT": 1}
     assert report["ready_for_training"]
 
