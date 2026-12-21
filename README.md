@@ -22,6 +22,8 @@ Metrics from the synthetic simulator do not predict real Brawl Stars win rate.
 - `src/bsbot/`: Q-learning, observation, tactical policy and simulator.
 - `scripts/sample_video_frames.py`: sample frames from an authorized local video.
 - `scripts/train_from_annotations.py`: behavior-cloning trainer.
+- `scripts/audit_annotations.py`: dataset integrity, duplicate, action-balance and 3k/6k progress audit.
+- `data/DATASET_SCALE.md`: large-dataset collection rules and target.
 - `data/README.md`: annotation schema and responsible dataset workflow.
 - `android/`: early Android starter; not a complete autonomous player.
 
