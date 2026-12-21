@@ -9,6 +9,7 @@ def test_catalog_is_100_unique_records(tmp_path):
     for index in range(100):
         matches.append({
             "id": f"m{index}",
+            "match_id": f"m{index}",
             "date": "2026-01-01",
             "event": "event",
             "team_a": f"team{index}",
@@ -28,11 +29,11 @@ def test_catalog_is_100_unique_records(tmp_path):
 def test_catalog_rejects_duplicate_ids(tmp_path):
     catalog = tmp_path / "catalog.json"
     item = {
-        "id": "same", "date": "2026-01-01", "event": "event",
+        "id": "same", "match_id": "same", "date": "2026-01-01", "event": "event",
         "team_a": "a", "team_b": "b", "score": "3:1",
         "result_source": "https://example.test/results",
     }
     catalog.write_text(json.dumps({"matches": [item, item]}), encoding="utf-8")
     report = validate(catalog, expected=2)
     assert not report["valid"]
-    assert any("duplicate id" in error for error in report["errors"])
+    assert any("duplicate match_id" in error for error in report["errors"])
