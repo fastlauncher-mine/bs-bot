@@ -1,0 +1,27 @@
+{
+  "experiment": "tabular-q-learning-duel-simulator",
+  "run_location": "isolated local training run",
+  "seed": 20261221,
+  "training": {
+    "episodes": 30000,
+    "wins": 29587,
+    "win_rate": 0.9862333333333333,
+    "mean_reward": 1.8054813888888888,
+    "states_learned": 232,
+    "final_epsilon": 0.05
+  },
+  "held_out_evaluation": {
+    "episodes": 500,
+    "wins": 500,
+    "win_rate": 1,
+    "mean_reward": 1.92752,
+    "seed": 9001
+  },
+  "environment": "synthetic 1v1 DuelEnv; not the Brawl Stars game",
+  "model_note": "This experiment's in-memory Q-table was not uploaded as the repository model artifact. Run scripts/train_and_evaluate.py to reproduce and write models/brawl_qtable.json.",
+  "limitations": [
+    "Metrics measure performance only in the simplified simulator.",
+    "No real match footage or player data was used.",
+    "Results do not predict win rate in Brawl Stars."
+  ]
+}
