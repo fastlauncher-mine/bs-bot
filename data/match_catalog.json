@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "note": "Curated public broadcast references for dataset preparation. Timestamps are broadcast chapter/start markers and should be checked against the video before labeling. This catalog is metadata only; it is not training data.",
+  "matches": [
+    {
+      "id": "wf26-day1-01",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "00:31:21",
+      "teams": [
+        "HMBLE",
+        "Team Heretics"
+      ],
+      "stage": "Group A Upper Bracket"
+    },
+    {
+      "id": "wf26-day1-02",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "01:17:23",
+      "teams": [
+        "RED Canids",
+        "Reply Totem"
+      ],
+      "stage": "Group A Upper Bracket"
+    },
+    {
+      "id": "wf26-day1-03",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "02:12:53",
+      "teams": [
+        "Crazy Raccoon",
+        "NAVI"
+      ],
+      "stage": "Group B Upper Bracket"
+    },
+    {
+      "id": "wf26-day1-04",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "03:11:09",
+      "teams": [
+        "Team Elektros",
+        "NOVO"
+      ],
+      "stage": "Group B Upper Bracket"
+    },
+    {
+      "id": "wf26-day1-05",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "03:50:12",
+      "teams": [
+        "RED Canids",
+        "Team Heretics"
+      ],
+      "stage": "Group A Lower Bracket"
+    },
+    {
+      "id": "wf26-day1-06",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "04:50:17",
+      "teams": [
+        "Reply Totem",
+        "HMBLE"
+      ],
+      "stage": "Group A Upper Finals"
+    },
+    {
+      "id": "wf26-day1-07",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "05:46:50",
+      "teams": [
+        "NOVO",
+        "Crazy Raccoon"
+      ],
+      "stage": "Group B Lower Bracket"
+    },
+    {
+      "id": "wf26-day1-08",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "07:01:09",
+      "teams": [
+        "Team Elektros",
+        "NAVI"
+      ],
+      "stage": "Group B Upper Finals"
+    },
+    {
+      "id": "wf26-day1-09",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "07:56:39",
+      "teams": [
+        "Team Heretics",
+        "Reply Totem"
+      ],
+      "stage": "Group A Lower Finals"
+    },
+    {
+      "id": "wf26-day1-10",
+      "event": "Brawl Stars Championship 2026 World Finals Day 1",
+      "video_url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "broadcast_start": "08:47:49",
+      "teams": [
+        "NOVO",
+        "NAVI"
+      ],
+      "stage": "Group B Lower Finals"
+    }
+  ]
+}
