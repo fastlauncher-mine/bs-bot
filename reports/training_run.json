@@ -1,0 +1,14 @@
+{
+  "model": "models/brawl_qtable.json",
+  "algorithm": "tabular Q-learning",
+  "training_environment": "DuelEnv synthetic 1v1 simulator",
+  "episodes": 3000,
+  "training_wins": 2947,
+  "training_win_rate": 0.9823333333333333,
+  "learned_states": 206,
+  "alpha": 0.15,
+  "gamma": 0.95,
+  "final_epsilon": 0.05,
+  "seed": 7,
+  "caveat": "These metrics are from the repository's simplified simulator only. They are not Brawl Stars match results and do not demonstrate performance in the live game."
+}
