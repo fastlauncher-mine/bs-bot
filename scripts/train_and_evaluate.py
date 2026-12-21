@@ -9,7 +9,6 @@ import argparse
 import json
 from pathlib import Path
 
-from bsbot.agent import QLearningAgent
 from bsbot.training import evaluate, train
 
 
