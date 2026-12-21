@@ -1,6 +1,6 @@
 """Small deterministic-enough 1v1 training environment; not the actual game."""
-from dataclasses import dataclass
 import random
+from dataclasses import dataclass
 
 from .observation import Action, Observation
 
