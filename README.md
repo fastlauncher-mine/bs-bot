@@ -1,62 +1,29 @@
 # Brawl AI — bs-bot
 
-Экспериментальный AI-проект для исследования тактики Brawl Stars на Android.
+Research prototype for a Brawl Stars tactical AI. It currently has a synthetic Q-learning environment and a video-review pipeline for human-labeled match examples.
 
-> Важно: это исследовательский прототип, а не готовый игровой бот. Q-learning сейчас обучается в упрощённой синтетической среде 1v1. Метрики симулятора нельзя считать процентом побед в Brawl Stars.
+## Learn from match videos
+Use only videos you own, have permission to use, or are otherwise authorized to process. Respect platform terms and copyright; no automated scraping or DRM bypass is included.
 
-## Возможности
-- Тактическая политика: отступить, держать дистанцию, преследовать, атаковать, использовать супер при выгодной ситуации.
-- Tabular Q-learning с epsilon-greedy exploration.
-- Сохранение и загрузка Q-table в JSON.
-- Метрики обучения и отдельная оценка на фиксированном seed.
-- Абстракция наблюдения для будущего CV-модуля.
-- CLI, unit-тесты и GitHub Actions.
-- Android-каркас для дальнейшего прототипирования.
+1. Install: `pip install -e ".[vision,dev]"`
+2. Sample a locally available authorized match: `python scripts/sample_video_frames.py path/to/match.mp4 --every-seconds 1`
+3. Review frames and create `data/annotations.jsonl` using the schema in `data/README.md`.
+4. Train: `python scripts/train_from_annotations.py --data data/annotations.jsonl`
+5. The imitation model is saved as `models/youtube_imitation_qtable.json`.
 
-## Обучение и проверка
+A match video does not expose exact controller inputs or all hidden game state. Labels are human-reviewed estimates; this is behavior cloning from state/action labels, not raw-pixel end-to-end training. Split validation by whole match/video, not neighboring frames.
 
-Требуется Python 3.11+.
+## Synthetic simulator
+`python scripts/train_and_evaluate.py --episodes 30000 --eval-episodes 500`
 
-```bash
-python -m venv .venv
-# Windows:
-.venv\\Scripts\\activate
-# Linux/macOS:
-source .venv/bin/activate
-pip install -e ".[dev]"
+Metrics from the synthetic simulator do not predict real Brawl Stars win rate.
 
-python scripts/train_and_evaluate.py --episodes 30000 --eval-episodes 500
-pytest
-```
+## Structure
+- `src/bsbot/`: Q-learning, observation, tactical policy and simulator.
+- `scripts/sample_video_frames.py`: sample frames from an authorized local video.
+- `scripts/train_from_annotations.py`: behavior-cloning trainer.
+- `data/README.md`: annotation schema and responsible dataset workflow.
+- `android/`: early Android starter; not a complete autonomous player.
 
-Команда сохраняет модель в `models/brawl_qtable.json` и отчёт в `reports/training_run.json`. Для быстрой проверки можно использовать:
-
-```bash
-bsbot train --episodes 3000 --output models/brawl_qtable.json
-bsbot evaluate --episodes 200 --model models/brawl_qtable.json
-bsbot demo --model models/brawl_qtable.json
-```
-
-## Архитектура
-- `src/bsbot/simulator.py` — синтетическая учебная среда, не подключается к игре.
-- `src/bsbot/agent.py` — Q-learning, epsilon-greedy, сохранение модели.
-- `src/bsbot/training.py` — циклы обучения и оценки.
-- `src/bsbot/policy.py` — rule-based baseline.
-- `src/bsbot/observation.py` — типы данных для будущего распознавания кадра.
-- `scripts/train_and_evaluate.py` — воспроизводимый запуск обучения и отчёта.
-- `android/` — ранний Android-каркас; полноценного CV и игрового агента пока нет.
-
-## Честные ограничения
-- Обучение на синтетической среде не переносится автоматически на настоящую игру.
-- Для реального зрения нужны кадры с явным согласием пользователя, размеченный датасет и проверка качества детектора.
-- Для Android 10–17 нужны отдельные сборки и тесты на реальных устройствах.
-- Не используйте автоматизацию в публичных матчах, если она нарушает правила игры или может привести к блокировке аккаунта.
-
-## План
-1. Улучшить симулятор: разные типы противников, карты, укрытия, перезарядка и снаряды.
-2. Добавить benchmark против нескольких baseline-стратегий.
-3. Подготовить интерфейс для размеченных скриншотов и тестировать CV отдельно.
-4. Проверить перенос абстрактной политики на контролируемой тестовой сцене.
-
-## Лицензия
-MIT — см. LICENSE.
+## Android
+Android 10+ is the declared minimum target. Actual support on Android 10–17 requires device testing. Do not use automation in public matches where it violates game rules or risks account penalties.
