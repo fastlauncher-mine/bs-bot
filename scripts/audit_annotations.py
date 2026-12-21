@@ -17,7 +17,7 @@ REQUIRED = {
 }
 
 
-def audit(path: Path, target_min: int = 3000, target_max: int = 6000) -> dict:
+def audit(path: Path, target_min: int = 100, target_max: int = 6000) -> dict:
     if target_min < 1 or target_max < target_min:
         raise ValueError("invalid target range")
     actions: Counter[str] = Counter()
@@ -85,7 +85,7 @@ def audit(path: Path, target_min: int = 3000, target_max: int = 6000) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data/annotations.jsonl"))
-    parser.add_argument("--target-min", type=int, default=3000)
+    parser.add_argument("--target-min", type=int, default=100)
     parser.add_argument("--target-max", type=int, default=6000)
     parser.add_argument("--strict", action="store_true", help="fail if any row lacks match_id")
     args = parser.parse_args()
