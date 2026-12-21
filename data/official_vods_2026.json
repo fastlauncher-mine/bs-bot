@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "count": 18,
+  "disclaimer": "Public video references only. No video has been downloaded, sampled or labeled by adding this catalog.",
+  "sources": [
+    {
+      "id": "wf26-d1",
+      "event": "Brawl Stars Championship 2026 World Finals — Day 1",
+      "date": "2026-11-20",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=XRAXvl3SH8I",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "wf26-d2",
+      "event": "Brawl Stars Championship 2026 World Finals — Day 2",
+      "date": "2026-11-21",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=F-qGcKYMNPc",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "wf26-d3",
+      "event": "Brawl Stars Championship 2026 World Finals — Day 3",
+      "date": "2026-11-22",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=CEEFBI6bI5w",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "lcq26-d1",
+      "event": "Brawl Stars Championship 2026 Last Chance Qualifier — Day 1",
+      "date": "2026-10-16",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=UWXyKZl3e_A",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "lcq26-d2",
+      "event": "Brawl Stars Championship 2026 Last Chance Qualifier — Day 2",
+      "date": "2026-10-17",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=PIAPgulZPa4",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "mf26-jul-na",
+      "event": "Brawl Stars Championship 2026 July Monthly Finals — North America",
+      "date": "2026-07-19",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=bYqosRuek6E",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "mf26-jul-ea",
+      "event": "Brawl Stars Championship 2026 July Monthly Finals — East Asia",
+      "date": "2026-07-17",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=bRczXT2Md8A",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "mf26-jun-emea",
+      "event": "Brawl Stars Championship 2026 June Monthly Finals — EMEA",
+      "date": "2026-06-14",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=9u6gOe_Ff9U",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "mf26-aug-ea",
+      "event": "Brawl Stars Championship 2026 August Monthly Finals — East Asia",
+      "date": "2026-08-07",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=ZIGzQ-zJFWc",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "mf26-apr-ea",
+      "event": "Brawl Stars Championship 2026 April Monthly Finals — East Asia",
+      "date": "2026-04-10",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=74Y8kR5OR5Q",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "mf26-mar-emea",
+      "event": "Brawl Stars Championship 2026 March Monthly Finals — EMEA",
+      "date": "2026-03-15",
+      "channel": "Brawl Stars Esports",
+      "url": "https://www.youtube.com/watch?v=5iMwKILTE4w",
+      "status": "official_full_broadcast"
+    },
+    {
+      "id": "bigg-26",
+      "event": "BIGG Pro Series 2026 Paris Games Week — BIG vs HMBLE",
+      "date": "2026-10-25",
+      "channel": "Match VOD linked by Esports Schedule",
+      "url": "https://www.youtube.com/live/dhumI6r2ny4",
+      "status": "linked_vod"
+    },
+    {
+      "id": "fearless-26-oct2",
+      "event": "Fearless FaceOffs 2026 — selected Oct 2 match VOD",
+      "date": "2026-10-02",
+      "channel": "Match VOD linked by Esports Schedule",
+      "url": "https://www.youtube.com/live/A-RMOLmIujY",
+      "status": "linked_vod"
+    },
+    {
+      "id": "star-latam-26-sep28",
+      "event": "Star League LATAM — Sep 28 broadcast",
+      "date": "2026-09-28",
+      "channel": "Match VOD linked by Esports Schedule",
+      "url": "https://www.youtube.com/live/Wo_Q1ACPF9o",
+      "status": "linked_vod"
+    },
+    {
+      "id": "star-latam-26-sep27",
+      "event": "Star League LATAM — Sep 27 broadcast",
+      "date": "2026-09-27",
+      "channel": "Match VOD linked by Esports Schedule",
+      "url": "https://www.youtube.com/live/vnIdKzR9o4g",
+      "status": "linked_vod"
+    },
+    {
+      "id": "ignis-26-sep26",
+      "event": "Ignis Challenge — Sep 26 broadcast",
+      "date": "2026-09-26",
+      "channel": "Match VOD linked by Esports Schedule",
+      "url": "https://www.youtube.com/live/uiTl7BmnUuQ",
+      "status": "linked_vod"
+    },
+    {
+      "id": "fearless-26-sep19",
+      "event": "Fearless FaceOffs — Sep 19 broadcast",
+      "date": "2026-09-19",
+      "channel": "Match VOD linked by Esports Schedule",
+      "url": "https://www.youtube.com/live/_SVKAOKaGDI",
+      "status": "linked_vod"
+    },
+    {
+      "id": "fearless-26-sep18",
+      "event": "Fearless FaceOffs — Sep 18 broadcast",
+      "date": "2026-09-18",
+      "channel": "Match VOD linked by Esports Schedule",
+      "url": "https://www.youtube.com/live/x2SCGI4b2KY",
+      "status": "linked_vod"
+    }
+  ]
+}
