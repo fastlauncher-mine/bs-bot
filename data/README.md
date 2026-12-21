@@ -38,7 +38,15 @@ Example:
 
 Values use the same compact scale expected by `Observation`: health/enemy_health 0-100, distance in coarse game units, ammo 0-3, super_charge 0-100, booleans for danger/near obstacle. Use only frames where the player and relevant state are reasonably visible. Keep match/video IDs and timestamps in a separate audit sheet if needed; do not commit personal data.
 
-## 3. Train and evaluate
+## 3. Audit, train and evaluate
+
+```bash
+python scripts/audit_annotations.py --data data/annotations.jsonl
+```
+
+The audit counts only unique match IDs represented in reviewed labels, checks duplicates and invalid values, and reports progress toward 3,000 (minimum) / 6,000 (stretch) matches. See `data/DATASET_SCALE.md` for scaling rules.
+
+## 4. Train and evaluate
 
 ```bash
 python scripts/train_from_annotations.py --data data/annotations.jsonl
