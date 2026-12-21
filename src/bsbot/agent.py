@@ -59,7 +59,7 @@ class QLearningAgent:
         }, indent=2), encoding="utf-8")
 
     @classmethod
-    def load(cls, path: str | Path) -> "QLearningAgent":
+    def load(cls, path: str | Path) -> QLearningAgent:
         data = json.loads(Path(path).read_text(encoding="utf-8"))
         if data.get("format") != 1:
             raise ValueError("Unsupported model format")
